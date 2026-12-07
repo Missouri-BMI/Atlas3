@@ -23,6 +23,8 @@ build/
 
 # Site-specific runtime configuration (not committed — use config-local.example.json as template)
 public/config-local.json
+# Per-environment configuration baked into an image with --build-arg CONFIG_LOCAL=...
+.settings/
 
 # Built plugin parcels — produced by `npm run build` in each
 # plugins-dev/<plugin>/ directory. Source lives in plugins-dev/.
