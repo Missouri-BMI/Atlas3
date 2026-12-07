@@ -68,7 +68,7 @@
     "vue-echarts": "^8.0.1",
     "vue-router": "^4.6.5",
     "vuetify": "^3.5.0",
-    "zod": "^3.22.0"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",
